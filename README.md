@@ -1,6 +1,6 @@
 # АНАСТАСИЯ ХОХРЯКОВА
 
-**GitHub:** [ссылка] | **Telegram:** @sshelma | **LinkedIn:** [ссылка]
+ **Telegram:** @sshelma | **LinkedIn:*[https://www.linkedin.com/in/hoanastasia/]
 **Телефон:** +7-(901)-349-07-11 | **Email:** anashelm@yandex.ru
 
 ## О СЕБЕ
